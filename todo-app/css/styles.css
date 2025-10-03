@@ -1,0 +1,124 @@
+/* Reset dasar biar konsisten di semua browser */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* Container utama */
+main#app {
+  width: 100%;
+  max-width: 500px;
+  background: #fffebd;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  padding: 24px;
+}
+
+/* Judul */
+h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Input + button sejajar */
+#task-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+#taskInput:focus {
+  outline: none;
+  border-color: #f8fc1d;
+}
+
+/* Tombol utama */
+#addTaskBtn {
+  background: #dfc902;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+#addTaskBtn:hover {
+  background: #b9a702;
+  transform: translateY(-1px);
+}
+
+/* List tugas */
+#taskList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Item tugas */
+#taskList li {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  padding: 12px 14px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+#taskList li:hover {
+  background: #f1f1f1;
+}
+
+/* Teks tugas */
+.task-text {
+  flex: 1;
+  margin-right: 12px;
+}
+
+/* Tombol di tiap task */
+.task-actions button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.task-actions button:hover {
+  background: #ececec;
+}
+
+/* Style kalau task complete */
+.completed {
+  text-decoration: line-through;
+  color: #cc382e;
+}

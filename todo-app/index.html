@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal To-Do List</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main id="app" aria-labelledby="app-title">
+    <h1 id="app-title">Personal To-Do List</h1>
+
+    <!-- Input & Button (sesuai tugas) -->
+    <section id="task-input" aria-label="Tambah tugas">
+      <input
+        type="text"
+        id="taskInput"
+        name="task"
+        placeholder="Add new task..."
+        aria-label="Add new task"
+        autocomplete="off"
+      />
+      <button type="button" id="addTaskBtn">Add Task</button>
+    </section>
+
+    <!-- Task list container (ul sesuai requirement) -->
+    <section id="tasks" aria-label="Daftar tugas">
+      <ul id="taskList" aria-live="polite">
+        <!-- Tasks akan dimasukkan di sini oleh JavaScript -->
+      </ul>
+    </section>
+  </main>
+
+  <!-- nanti kita tambahkan file JS di js/script.js -->
+  <!-- <script src="js/script.js"></script> -->
+<script src="js/script.js"></script>
+</body>
+</html>
